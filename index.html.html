@@ -1,0 +1,549 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agustín Gianni | Comunicación y marketing digital</title>
+<meta name="theme-color" content="#a9d8f5">
+<meta property="og:type" content="website">
+<meta name="claude:search" content="Portfolio personal de Agustín Gianni, de comunicación y marketing digital en Buenos Aires, en español y en inglés. Se recorren cuatro proyectos con su caso completo, una galería de piezas en carruseles por proyecto, la experiencia laboral, los servicios y los datos de contacto. Fondo blanco, bandas celestes y detalles en rojo. Sitio personal, book, currículum web.">
+<meta name="description" content="Portfolio de Agustín Gianni: contenido para redes, campañas y proyectos web.">
+<meta property="og:title" content="Agustín Gianni, comunicación y marketing digital">
+<meta property="og:description" content="Contenido para redes, campañas y proyectos web.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23a9d8f5'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Arial' font-weight='900' font-size='32' letter-spacing='-2' fill='%2310182b'%3EAG%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;500;600;700;800&display=swap">
+<style>
+/* Colores y tipografía de todo el sitio: se cambian acá */
+:root{color-scheme:light;--sol:#a9d8f5;--tinta:#10182b;--gris:#4b5568;--papel:#fff;--rojo:#d92b1f;--r:22px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--papel);color:var(--tinta);font:17px/1.55 "Rethink Sans",system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}
+h1,h2,h3{line-height:1.06;letter-spacing:-.025em;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(32px,4.6vw,52px)}
+h3{font-size:22px;letter-spacing:-.01em}
+.band{padding:clamp(56px,8vw,112px) max(5vw,20px)}
+.in{max-width:1240px;margin:auto}
+.sol{background:var(--sol)}
+.bajada{color:var(--gris);max-width:56ch;margin-top:14px}
+.cab{margin-bottom:clamp(28px,4vw,48px)}
+.cab h2{display:flex;align-items:center;gap:16px}
+.num{font-size:14px;font-weight:700;letter-spacing:0;line-height:1;background:var(--rojo);color:#fff;border-radius:99px;padding:7px 12px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:10px 22px;border:2px solid var(--tinta);border-radius:99px;font-family:inherit;font-size:16px;font-weight:600;line-height:1.2;text-decoration:none;background:transparent;color:var(--tinta);cursor:pointer;transition:background .2s,color .2s}
+.btn:hover,.btn.on{background:var(--tinta);color:#fff}
+.btn.lleno{background:var(--tinta);color:#fff}.btn.lleno:hover{background:var(--rojo);border-color:var(--rojo)}
+:focus-visible{outline:3px solid var(--rojo);outline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.btn.rojo{background:var(--rojo);border-color:var(--rojo);color:#fff}.btn.rojo:hover{background:var(--tinta);border-color:var(--tinta)}
+
+/* Movimiento. Todo se apaga solo si la persona pide menos animaciones en su sistema */
+:root{--ease:cubic-bezier(.22,1,.36,1)}
+@keyframes sube{from{opacity:0;transform:translateY(34px)}}
+@keyframes letra{from{transform:translateY(115%)}}
+@keyframes crece{from{opacity:0;transform:scale(.86)}}
+@keyframes linea{from{transform:scaleX(0)}}
+@keyframes late{50%{opacity:.25}}
+@keyframes entra{from{opacity:0;transform:scale(.96)}}
+.rv{opacity:0}.ve{animation:sube .9s var(--ease) var(--d,0s) backwards}
+.btn{transition:background .25s,color .25s,border-color .25s,transform .4s var(--ease)}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:none}
+.arr::after{content:'';width:13px;height:13px;flex:none;background:currentColor;-webkit-mask:var(--fl);mask:var(--fl);transition:transform .45s var(--ease)}
+:root{--fl:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 18L18 6M8 6h10v10'/%3E%3C/svg%3E") center/contain no-repeat}
+.arr:hover::after{transform:translate(3px,-3px)}
+.volver::before{content:'';width:13px;height:13px;background:currentColor;-webkit-mask:var(--fl);mask:var(--fl);transform:rotate(-135deg);transition:transform .45s var(--ease)}
+.volver:hover::before{transform:translateX(-4px) rotate(-135deg)}
+.tags li{transition:transform .4s var(--ease),background .25s,color .25s,border-color .25s}
+.tags li:hover{transform:translateY(-3px);background:var(--rojo);border-color:var(--rojo);color:#fff}
+#sube{position:fixed;right:max(20px,env(safe-area-inset-right));bottom:20px;z-index:15;width:50px;height:50px;border-radius:50%;border:2px solid #fff;background:var(--rojo);color:#fff;display:grid;place-items:center;cursor:pointer;opacity:0;visibility:hidden;transform:translateY(16px);transition:.4s var(--ease)}
+@media(max-width:760px){#sube{width:44px;height:44px;bottom:10px}}
+#sube.si{opacity:1;visibility:visible;transform:none}#sube:hover{background:var(--tinta)}
+.cuerpo figure img{cursor:zoom-in}
+dialog[open] img{animation:entra .35s var(--ease)}
+::view-transition-group(panel){animation-duration:.55s;animation-timing-function:cubic-bezier(.22,1,.36,1)}
+::view-transition-old(panel),::view-transition-new(panel){height:100%;object-fit:cover;object-position:top left}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.3s}
+.barra{view-transition-name:barra}
+html{overflow-anchor:none}
+.claro{border-color:#fff;color:#fff}.claro:hover{background:#fff;color:var(--tinta)}
+</style>
+</head>
+<body>
+<style>
+.barra{position:sticky;top:0;z-index:20;background:var(--sol);border-bottom:2px solid var(--tinta);padding:0 max(5vw,20px)}
+.barra .in{display:flex;align-items:center;gap:26px;min-height:68px}
+.barra a{text-decoration:none}
+.marca{font-weight:800;font-size:19px;margin-right:auto;letter-spacing:-.02em}
+.menu{display:flex;gap:26px;align-items:center}
+.menu a:not(.btn){font-weight:600;font-size:16px;padding:10px 0;border-bottom:2px solid transparent}
+.menu a:not(.btn):hover{border-color:var(--tinta)}
+#abrir{display:none}
+@media(max-width:1020px){
+#abrir{display:inline-flex;min-height:44px;padding:8px 18px}
+.menu{display:none;position:absolute;left:0;right:0;top:100%;background:var(--sol);border-bottom:2px solid var(--tinta);padding:12px max(5vw,20px) 24px;flex-direction:column;align-items:flex-start;gap:4px}
+.menu.ver{display:flex}.menu a:not(.btn){font-size:22px}.menu .btn{margin-top:10px}}
+.idioma{display:flex;border:2px solid var(--tinta);border-radius:99px;overflow:hidden}
+.idioma button{border:0;background:none;color:var(--tinta);font:inherit;font-weight:700;font-size:15px;min-height:42px;padding:0 13px;cursor:pointer}
+.idioma button[aria-pressed=true]{background:var(--tinta);color:#fff}
+.menu a:not(.btn){position:relative;border:0}
+.menu a:not(.btn)::after{content:'';position:absolute;left:0;right:0;bottom:4px;height:3px;border-radius:3px;background:var(--rojo);transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
+.menu a:not(.btn):hover::after,.menu a.act::after{transform:scaleX(1)}
+#avance{position:absolute;left:0;right:0;bottom:-2px;height:4px;background:var(--rojo);transform:scaleX(0);transform-origin:left}
+@media(max-width:1020px){.barra .in{gap:10px}.menu.ver{animation:entra .3s var(--ease)}.idioma{order:0}}
+</style>
+<header class="barra"><div class="in">
+<a class="marca" href="#inicio">Agustín Gianni</a>
+<div class="idioma" role="group" aria-label="Idioma / Language"><button data-l="es" aria-pressed="true">ES</button><button data-l="en" aria-pressed="false">EN</button></div>
+<button class="btn" id="abrir" aria-expanded="false" aria-controls="menu" data-en="Menu">Menú</button>
+<nav class="menu" id="menu">
+<a href="#proyectos" data-en="Projects">Proyectos</a><a href="#sobre-mi" data-en="About">Sobre mí</a><a href="#experiencia" data-en="Experience">Experiencia</a><a href="#galeria" data-en="Gallery">Galería</a><a class="btn cv" href="CV-Agustin-Gianni.pdf" download data-en="Download CV">Descargar CV</a><a class="arr btn rojo" href="#contacto" data-en="Contact">Contacto</a>
+</nav></div><div id="avance" aria-hidden="true"></div></header>
+
+<main id="portada">
+<style>
+.hero{border-bottom:2px solid var(--tinta)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.sobre{display:flex;align-items:center;gap:14px;font-weight:600;font-size:17px;margin-bottom:22px}
+.sobre::before{content:'';width:56px;height:3px;background:var(--rojo)}
+.hero h1{font-size:clamp(56px,8.4vw,118px);line-height:.88;letter-spacing:-.055em}
+.hero .baj{font-size:clamp(18px,1.7vw,21px);max-width:34ch;margin:26px 0 30px;font-weight:500}
+.hero .acc{display:flex;flex-wrap:wrap;gap:12px;margin:0}
+.hero h1 span{display:block;overflow:hidden;padding:.14em .06em .2em 0;margin:-.14em 0 -.2em}
+.hero h1 i{display:inline-block;font-style:normal;animation:letra .9s var(--ease) calc(.1s + var(--i)*.035s) backwards}
+.sobre::before{transform-origin:left;animation:linea .8s var(--ease) .1s backwards}
+.sobre,.hero .baj,.hero .acc{animation:sube .9s var(--ease) .1s backwards}.hero .baj{animation-delay:.45s}.hero .acc{animation-delay:.58s}
+.retrato{position:relative;width:100%;max-width:480px;justify-self:end;animation:crece 1.2s var(--ease) .2s backwards}
+.marco{border-radius:50%;overflow:hidden;border:3px solid var(--rojo);aspect-ratio:1}
+.hero .foto{width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.retrato:hover .foto{transform:scale(1.05)}
+@media(max-width:760px){.hero .in{grid-template-columns:minmax(0,1fr);gap:40px}.retrato{max-width:360px;justify-self:center}}
+</style>
+<section class="band sol hero" id="inicio"><div class="in">
+<div>
+<p class="sobre">Portfolio 2026</p>
+<h1 aria-label="Agustín Gianni"><span aria-hidden="true"><i style="--i:0">A</i><i style="--i:1">g</i><i style="--i:2">u</i><i style="--i:3">s</i><i style="--i:4">t</i><i style="--i:5">í</i><i style="--i:6">n</i></span><span aria-hidden="true"><i style="--i:4">G</i><i style="--i:5">i</i><i style="--i:6">a</i><i style="--i:7">n</i><i style="--i:8">n</i><i style="--i:9">i</i></span></h1>
+<p class="baj" data-en="Communication and digital marketing. I write, design and plan content for social media, campaigns and websites.">Comunicación y marketing digital. Escribo, diseño y planifico contenido para redes, campañas y proyectos web.</p>
+<div class="acc"><a class="arr btn lleno" href="#proyectos" data-en="See projects">Ver proyectos</a><a class="arr btn" href="#contacto" data-en="Get in touch">Escribime</a></div>
+</div>
+<div class="retrato"><div class="marco"><img class=foto src="img/agustin.webp" width="863" height="863" alt="Retrato de Agustín Gianni" data-alt="Portrait of Agustín Gianni"></div></div>
+</div></section>
+
+<style>
+.proy{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.4vw,32px)}
+.proy a{display:flex;flex-direction:column;border:2px solid var(--tinta);border-radius:var(--r);overflow:hidden;text-decoration:none;background:#fff;transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
+.proy a:hover{transform:translateY(-6px);box-shadow:0 22px 44px #10182b2e}
+.tapa{aspect-ratio:16/11;display:flex;justify-content:center;align-items:center;gap:4%;overflow:hidden;border-bottom:2px solid var(--tinta)}
+.tapa img{border-radius:8px}
+.tapa.una img{width:86%}.tapa.dos img{width:36%}.tapa.dos img:first-child{transform:translateY(9%) rotate(-3deg)}.tapa.dos img:last-child{transform:translateY(-5%) rotate(3deg)}
+.pie{padding:20px 24px 26px;display:grid;gap:8px}
+.pie small{font-size:15px;color:var(--gris)}
+.pie h3{font-size:clamp(24px,2.4vw,30px)}
+@media(max-width:640px){.proy{grid-template-columns:minmax(0,1fr)}}
+.tapa img{transition:transform 1s var(--ease)}
+.proy a:hover .una img{transform:scale(1.05)}
+.proy a:hover .dos img:first-child{transform:translate(-6%,5%) rotate(-7deg)}.proy a:hover .dos img:last-child{transform:translate(6%,-8%) rotate(6deg)}
+.pie{position:relative;padding-right:92px}
+.meta{display:flex;align-items:center;gap:10px}.meta b{background:var(--rojo);color:#fff;font-size:14px;line-height:1;padding:6px 11px;border-radius:99px}
+.ir{position:absolute;right:22px;bottom:24px;width:48px;height:48px;border-radius:50%;border:2px solid var(--tinta);display:grid;place-items:center;transition:.35s}
+.ir::before{content:'';width:16px;height:16px;background:currentColor;-webkit-mask:var(--fl);mask:var(--fl);transition:transform .5s var(--ease)}
+.proy a:hover .ir{background:var(--rojo);border-color:var(--rojo);color:#fff}.proy a:hover .ir::before{transform:rotate(45deg)}
+</style>
+<section class="band" id="proyectos"><div class="in">
+<div class="cab"><h2><span class="num">01</span><span data-en="Selected projects">Proyectos seleccionados</span></h2><p class="bajada" data-en="Some of the work I am most proud of.">Algunos de los trabajos de los que estoy más orgulloso.</p></div>
+<div class="proy">
+<a href="#sed-de-datos"><div class="tapa una" style="background:#06264a"><img loading=lazy src="img/sdd-inicio.webp" width="1280" height="832" alt="Portada del sitio Sed de Datos" data-alt="Home page of Sed de Datos"></div><div class="pie"><div class="meta"><b>2026</b><small data-en="Final degree project (TIF)">Trabajo Integrador Final (TIF)</small></div><h3>Sed de Datos</h3><p data-en="A website, a game and an X account about the water that artificial intelligence uses.">Un sitio, un juego y una cuenta de X sobre el agua que gasta la inteligencia artificial.</p><span class="ir" aria-hidden="true"></span></div></a>
+<a href="#sequia"><div class="tapa una" style="background:#4fd6ff"><img loading=lazy src="img/sequia-portada.webp" width="900" height="473" alt="Portada del juego SequIA" data-alt="Cover of the SequIA game"></div><div class="pie"><div class="meta"><b>2026</b><small data-en="Web game">Juego web</small></div><h3>SequIA</h3><p data-en="You run a data center and see what happens to its water, energy and budget.">Manejás un centro de datos y ves qué pasa con el agua, la energía y el presupuesto.</p><span class="ir" aria-hidden="true"></span></div></a>
+<a href="#comu-fest"><div class="tapa dos" style="background:#671e84"><img loading=lazy src="img/comu-discurso.webp" width="607" height="859" alt="Afiche Ingresante, pero con discurso" data-alt="Poster: first-year student, but with opinions"><img loading=lazy src="img/comu-volante.webp" width="605" height="859" alt="Folleto de la Comu Fest" data-alt="Comu Fest flyer"></div><div class="pie"><div class="meta"><b>2025</b><small data-en="Branding and print design">Identidad y gráfica impresa</small></div><h3>Comu Fest</h3><p data-en="Print pieces for the 40th anniversary party of the Communication degree at the University of Buenos Aires.">Las piezas impresas de la fiesta por los 40 años de Comunicación de la UBA.</p><span class="ir" aria-hidden="true"></span></div></a>
+<a href="#hecho-en-buenos-aires"><div class="tapa dos" style="background:#d25400"><img loading=lazy src="img/hba-suscripcion.webp" width="738" height="921" alt="Posteo de suscripción" data-alt="Subscription post"><img loading=lazy src="img/hba-artehba.webp" width="738" height="921" alt="Posteo de Arte HBA" data-alt="Arte HBA post"></div><div class="pie"><div class="meta"><b>2025</b><small data-en="Social media">Redes sociales</small></div><h3>Hecho en Buenos Aires</h3><p data-en="Editorial calendar and Instagram posts for a street paper sold by people experiencing homelessness.">Calendario editorial y posteos de Instagram para una revista que venden personas en situación de calle.</p><span class="ir" aria-hidden="true"></span></div></a>
+</div></div></section>
+
+<style>
+.yo{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,4vw,64px)}
+.etq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(28px,4vw,64px);margin-top:clamp(28px,3.5vw,44px)}
+.etq>div{border-top:2px solid var(--tinta);padding-top:20px}
+.etq h3{margin-bottom:14px}
+.saludo span{display:block;margin-bottom:8px;font-size:22px;color:var(--gris);font-weight:600}
+.saludo b{display:block;font-size:clamp(44px,5.6vw,78px);line-height:.98;letter-spacing:-.035em;font-weight:800}
+.ficha{background:#fff;border:2px solid var(--tinta);border-radius:var(--r);padding:clamp(22px,2.6vw,36px);display:grid;gap:14px;font-size:clamp(17px,1.5vw,19px)}
+.ficha h3{font-size:clamp(22px,2.2vw,28px);margin:0;letter-spacing:-.02em}
+.ficha strong{color:var(--rojo);font-weight:700}
+.tags{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.tags li{border:2px solid var(--tinta);border-radius:99px;padding:6px 15px;font-weight:600;font-size:16px}
+.tags li:first-child{background:var(--rojo);border-color:var(--rojo);color:#fff}
+@media(max-width:760px){.etq,.yo{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band sol" id="sobre-mi" style="border-block:2px solid"><div class="in">
+<div class="cab"><h2><span class="num">02</span><span data-en="About me">Sobre mí</span></h2></div>
+<div class="yo">
+<p class="saludo"><span data-en="Hi,">Hola,</span><b data-en="I’m Agustín">Soy Agustín</b></p>
+<div class="ficha"><h3 data-en="Communication Sciences graduate and digital strategist in Buenos Aires">Licenciado en Ciencias de la Comunicación y estratega digital en Buenos Aires</h3><p data-en="I work on marketing from start to finish, <strong>from the creative idea to the metrics</strong>. I use data to decide what content to make and what to adjust in each campaign.">Trabajo el marketing de punta a punta, <strong>de la idea creativa al análisis de métricas</strong>. Uso los datos para decidir qué contenido hacer y qué ajustar en cada campaña.</p><p data-en="I specialize in digital communication, marketing and data analysis. I have spent <strong>more than 4 years managing clients</strong>, which helps me understand quickly what each project needs.">Me especializo en comunicación digital, marketing y análisis de datos. Llevo <strong>más de 4 años gestionando clientes</strong>, y eso me ayuda a entender rápido qué necesita cada proyecto.</p></div>
+</div>
+<div class="etq">
+<div><h3 data-en="Tools">Herramientas</h3><ul class="tags"><li>#Excel</li><li>#Google_Analytics</li><li>#Canva</li><li>#CapCut</li><li>#Meta_Business_Suite</li><li>#Google_Ads</li><li>#Salesforce</li><li>#HubSpot</li></ul></div>
+<div><h3 data-en="Skills">Habilidades</h3><ul class="tags"><li>#Data_Analysis</li><li data-en="#Digital_Strategy">#Estrategia_Digital</li><li>#Social_Listening</li><li data-en="#Client_Management">#Gestión_de_Clientes</li><li>#Storytelling</li><li data-en="#Content_Calendars">#Calendarios_de_Contenido</li></ul></div>
+</div></div></section>
+
+<style>
+.exp article{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,4fr) minmax(0,5fr);gap:10px 32px;padding:28px 0;border-top:2px solid var(--tinta)}
+.exp time,.exp .f{font-weight:700;font-size:18px}
+.exp .q{color:var(--gris)}
+.estudios{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;border-top:2px solid var(--tinta);padding-top:28px;margin-top:0}
+.estudios h3{margin-bottom:10px}.estudios p+p{margin-top:8px}
+@media(max-width:760px){.exp article,.estudios{grid-template-columns:minmax(0,1fr)}}
+.exp article{position:relative}
+.exp article::before{content:'';position:absolute;inset:0 -20px;border-radius:18px;background:#a9d8f5;opacity:0;transition:opacity .5s;z-index:-1}
+.exp{position:relative;z-index:0}
+.exp article>*{transition:transform .8s var(--ease)}
+.exp .f{display:flex;align-items:center;gap:12px;align-self:start}
+.exp .f span{border:2px solid var(--tinta);border-radius:99px;padding:5px 15px;font-size:16px;line-height:1.3}
+.exp article:first-of-type .f span{background:var(--rojo);border-color:var(--rojo);color:#fff}
+.exp .q{font-size:16px;margin-bottom:3px}
+.exp .f::before{content:'';flex:none;width:13px;height:13px;border-radius:50%;border:2.5px solid var(--tinta)}
+.exp article:first-of-type .f::before{background:var(--rojo);border-color:var(--rojo);animation:late 1.8s ease-in-out infinite}
+@media(hover:hover){.exp article:hover::before{opacity:.45}.exp article:hover>.f{transform:translateX(4px)}.exp article:hover>div{transform:translateX(10px)}}
+</style>
+<section class="band exp" id="experiencia"><div class="in">
+<div class="cab"><h2><span class="num">03</span><span data-en="Work experience">Experiencia laboral</span></h2></div>
+<article><p class="f"><span data-en="2022 to present">2022 a hoy</span></p><div><p class=q data-en="CAT Technologies, for Telecom Argentina">CAT Technologies, para Telecom Argentina</p><h3 data-en="Customer service and retention">Atención al cliente y retención</h3></div><p data-en="I solve more than 85% of queries on first contact and keep 97% of the customers who ask to cancel.">Resuelvo más del 85% de las consultas en el primer contacto y retengo al 97% de los clientes que piden la baja.</p></article>
+<article><p class="f"><span data-en="2025 to 2026">2025 a 2026</span></p><div><p class=q>Hecho en Buenos Aires</p><h3 data-en="Marketing assistant">Asistente de marketing</h3></div><p data-en="Editorial calendar, copy, graphics and short videos: 15 posts a month.">Calendario editorial, copies, piezas y videos cortos: 15 publicaciones por mes.</p></article>
+<article><p class="f"><span>2017</span></p><div><p class=q data-en="Estudio Jurídico Esteban (law firm)">Estudio Jurídico Esteban</p><h3 data-en="Marketing intern">Practicante de marketing</h3></div><p data-en="Social media, website, campaign analysis and the firm’s rebranding.">Redes, sitio web, análisis de campañas y rebranding del estudio.</p></article>
+<div class="estudios">
+<div><h3 data-en="Education">Formación</h3><p data-en="Degree in Communication Sciences, University of Buenos Aires. 2020 to 2026, diploma in process.">Licenciatura en Ciencias de la Comunicación, UBA. 2020 a 2026, título en trámite.</p></div>
+<div><h3 data-en="Courses">Cursos</h3><p data-en="Community management and digital marketing">Community management y marketing digital</p><p>Google Analytics</p><p data-en="Intermediate Excel">Excel intermedio</p></div>
+<div><h3 data-en="Languages">Idiomas</h3><p data-en="Spanish (native)">Español nativo</p><p data-en="English, upper intermediate (B2)">Inglés intermedio-avanzado (B2)</p></div>
+</div></div></section>
+
+<style>
+.gal{background:#eef5f9;border-block:2px solid var(--tinta);display:grid;gap:clamp(40px,5vw,64px)}
+.gal .cab{margin-bottom:0}
+.tira .t1{display:flex;align-items:end;gap:14px;margin-bottom:18px}
+.tira h3{font-size:clamp(24px,2.6vw,32px)}.tira .t1 div:first-child{margin-right:auto}.tira .t1 p{color:var(--gris)}
+.fl{display:flex;gap:8px}.fl button{width:46px;height:46px;border-radius:50%;border:2px solid var(--tinta);background:#fff;color:var(--tinta);cursor:pointer;display:grid;place-items:center}
+.fl button:hover{background:var(--tinta);color:#fff}
+.riel{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;padding:4px 4px 16px;scroll-padding-left:4px}
+.riel button{flex:none;height:clamp(300px,33vw,430px);padding:0;border:2px solid var(--tinta);border-radius:14px;overflow:hidden;background:#fff;scroll-snap-align:start;cursor:zoom-in}
+.riel{cursor:grab}.riel.arr-a{cursor:grabbing;scroll-snap-type:none;user-select:none}.riel button{transition:transform .5s var(--ease)}.riel button:hover{transform:translateY(-4px)}
+.riel img{-webkit-user-drag:none;height:100%;width:auto;max-width:none}
+@media(max-width:560px){.riel button{height:auto;width:74%}.riel img{width:100%;height:auto}.riel{align-items:center}}
+dialog{border:0;padding:0;background:transparent;max-width:min(94vw,1200px);color:#fff}
+dialog::backdrop{background:#10182bec}
+dialog img{max-height:78vh;width:auto;margin:auto;border-radius:10px}
+.pieb{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding-top:14px}
+</style>
+<section class="band gal" id="galeria"><div class="in" style="width:100%">
+<div class="cab"><h2><span class="num">04</span><span data-en="Gallery">Galería</span></h2><p class="bajada" data-en="More pieces from each project. Click one to enlarge it. The originals are in Spanish.">Más piezas de cada proyecto. Tocá una para verla grande.</p></div>
+</div>
+<div class="in tira" id="g-sdd" style="width:100%"></div>
+<div class="in tira" id="g-comu" style="width:100%"></div>
+<div class="in tira" id="g-hba" style="width:100%"></div>
+</section>
+<dialog id="visor" aria-label="Pieza ampliada"><img id="vimg" alt=""><div class="pieb"><span id="vtxt"></span><span><button class="btn claro" id="vant" data-en="Previous">Anterior</button> <button class="btn claro" id="vsig" data-en="Next">Siguiente</button> <button class="btn claro" id="vcer" data-en="Close">Cerrar</button></span></div></dialog>
+<style>
+.svs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.sv{display:flex;flex-direction:column;align-items:flex-start;min-height:280px;padding:clamp(20px,2.4vw,32px);border:2px solid var(--tinta);border-radius:var(--r);background:var(--sol);transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
+.sv.osc{background:var(--tinta);color:#fff}
+.sv:hover{transform:translateY(-6px);box-shadow:0 22px 40px #10182b33}
+.sv h3{font-size:clamp(25px,2.7vw,34px);letter-spacing:-.025em;margin:20px 0 10px}
+.sv p{max-width:44ch;margin-bottom:32px}
+.sv .hilo{width:calc(45% - 8px);margin:auto 4px 6px}.sv:hover .hilo{width:calc(100% - 8px)}
+@media(max-width:720px){.svs{grid-template-columns:minmax(0,1fr);gap:12px}.sv{min-height:220px}}
+</style>
+<section class="band" id="servicios"><div class="in">
+<div class="cab"><h2><span class="num">05</span><span data-en="Services">Servicios</span></h2><p class="bajada" data-en="What I can do as part of a team or for a one-off project.">Lo que puedo hacer en un equipo o para un proyecto puntual.</p></div>
+<div class="svs">
+<div class="sv "><span class="num">01</span><h3 data-en="Social media content">Contenido para redes</h3><p data-en="Posts, stories and short videos, with copy and graphics made together.">Posteos, historias y videos cortos, con el copy y la gráfica resueltos juntos.</p><span class="hilo" aria-hidden="true"></span></div>
+<div class="sv osc"><span class="num">02</span><h3 data-en="Branding and print design">Identidad y gráfica</h3><p data-en="Colors, type and pieces for a campaign: posters, postcards, flyers and leaflets.">Colores, tipografía y piezas para una campaña: afiches, postales, folletos y trípticos.</p><span class="hilo" aria-hidden="true"></span></div>
+<div class="sv osc"><span class="num">03</span><h3 data-en="Copywriting and ad writing">Copywriting y redacción publicitaria</h3><p data-en="Copy for posts, campaigns and websites. I also build the calendar: what gets published, when and with what goal.">Textos para posteos, campañas y sitios web. También armo el calendario: qué se publica, cuándo y con qué objetivo.</p><span class="hilo" aria-hidden="true"></span></div>
+<div class="sv "><span class="num">04</span><h3 data-en="Web design, UI/UX">Diseño web, UI/UX</h3><p data-en="Structure, screens and copy for sites that are quick to understand and easy to use on a phone.">Estructura, pantallas y textos de sitios que se entienden rápido y se usan bien desde el celular.</p><span class="hilo" aria-hidden="true"></span></div>
+</div></div></section>
+</main>
+
+<style>
+.caso .volver{margin-bottom:32px}
+.caso .top{border-bottom:2px solid var(--tinta);padding-block:clamp(32px,4vw,56px)}
+.caso h1{font-size:clamp(44px,7vw,92px);letter-spacing:-.045em;line-height:.95}
+.caso .lead{font-size:clamp(19px,2vw,25px);line-height:1.4;max-width:46ch;margin:22px 0 28px;font-weight:500}
+.datos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px 32px}
+.datos dt{font-size:15px;opacity:.8}.datos dd{font-weight:700}
+.acc{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.cuerpo{display:grid;gap:clamp(40px,5vw,72px)}
+.cuerpo .t{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:16px 40px}
+.cuerpo .t h2{font-size:clamp(28px,3vw,36px)}
+.cuerpo .t div{display:grid;gap:16px;max-width:66ch}
+.cuerpo figure img{border:2px solid var(--tinta);border-radius:16px;width:100%}
+.fila{display:grid;gap:18px;align-items:start}.f2{grid-template-columns:repeat(2,minmax(0,1fr))}.f3{grid-template-columns:repeat(3,minmax(0,1fr))}.f4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.cifras{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;border-block:2px solid var(--tinta);padding:26px 0}
+.cifras b{display:block;font-size:clamp(44px,6vw,76px);line-height:1;letter-spacing:-.04em}
+@media(max-width:720px){.cuerpo .t,.datos{grid-template-columns:minmax(0,1fr)}.cifras,.f3,.f4{grid-template-columns:repeat(2,minmax(0,1fr))}.fila{gap:12px}}
+.cifras{text-align:center}
+.cuatro{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px clamp(32px,5vw,72px)}
+.cuatro h2{font-size:15px;line-height:1.2;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--rojo);display:flex;align-items:center;gap:10px;margin-bottom:14px}.cuatro h2::before{content:'';width:8px;height:8px;border-radius:50%;background:currentColor}.cuatro .tif{font-weight:700;color:var(--tinta);margin-top:16px}
+.cuerpo .sub{font-size:clamp(26px,2.8vw,36px);border-bottom:2px solid var(--tinta);padding-bottom:12px;margin-bottom:-8px}
+.fila.angosta{max-width:800px;margin-inline:auto;width:100%}.fila.angosta img{aspect-ratio:7/10;object-fit:cover}
+.cels{display:grid;grid-template-columns:repeat(3,minmax(0,280px));justify-content:center;gap:clamp(8px,4vw,56px)}
+.sigue{display:block;background:var(--rojo);color:#fff;text-decoration:none;padding:clamp(32px,4vw,56px) max(5vw,20px);transition:background .2s}
+.sigue .in{position:relative}.sigue .in::after{content:'';position:absolute;right:0;top:50%;width:clamp(40px,6vw,76px);aspect-ratio:1;translate:0 -50%;background:currentColor;-webkit-mask:var(--fl);mask:var(--fl);transition:transform .6s var(--ease)}.sigue b{padding-right:90px;transition:transform .6s var(--ease)}
+.sigue:hover{background:var(--tinta)}.sigue:hover .in::after{transform:rotate(45deg)}.sigue:hover b{transform:translateX(10px)}
+.sigue b{display:block;font-size:clamp(34px,5vw,64px);line-height:1.05;letter-spacing:-.035em;font-weight:800}
+.muestras{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border:2px solid var(--tinta);border-radius:16px;overflow:hidden}
+.muestras span{padding:clamp(70px,9vw,120px) 12px 14px;font-weight:700;font-size:15px}
+.cel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(20px,4vw,56px);align-items:center}
+.cuerpo .cel>figure img{border:0;border-radius:0;max-width:340px;margin:auto}
+@media(max-width:720px){.fila.f3{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.cuatro,.cel{grid-template-columns:minmax(0,1fr)}.muestras{grid-template-columns:repeat(3,minmax(0,1fr))}.fila.juego{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+</style>
+<article class="caso" id="sed-de-datos" hidden>
+<header class="band top" style="background:#06264a;color:#fff"><div class="in">
+<a class="btn volver claro" href="#proyectos" data-en="Back to projects">Volver a proyectos</a>
+<h1>Sed de Datos</h1><p class="lead" data-en="A digital media project about the water and energy that artificial intelligence uses. It was my final degree project (TIF) at the University of Buenos Aires.">Un medio digital sobre el agua y la energía que gasta la inteligencia artificial. Fue mi Trabajo Integrador Final (TIF) en la UBA.</p>
+<dl class="datos"><div><dt data-en="Year">Año</dt><dd>2026</dd></div><div><dt data-en="My work">Mi trabajo</dt><dd data-en="Research, writing, branding, site direction and social media">Investigación, textos, identidad, dirección del sitio y difusión</dd></div><div><dt data-en="Tools">Herramientas</dt><dd>Canva, GitHub, Vercel, Claude, Gemini</dd></div></dl><p class="acc"><a class="arr btn" style="background:#ff6a00;color:#10182b;border-color:#ff6a00" href="https://seddedatos.com.ar" target="_blank" rel="noopener" data-en="Visit seddedatos.com.ar">Entrar a seddedatos.com.ar</a><a class="arr btn claro" href="https://x.com/SedDeDatos" target="_blank" rel="noopener" data-en="@SedDeDatos on X">@SedDeDatos en X</a></p>
+</div></header>
+<div class="band"><div class="in cuerpo">
+<figure><img src="img/sdd-inicio.webp" width="1280" height="832" alt="Portada de seddedatos.com.ar: Cada consulta a una IA gasta electricidad y agua" data-alt="Home page of seddedatos.com.ar: every AI query uses electricity and water"></figure>
+<div class="cuatro">
+<div><h2 data-en="Context">Contexto</h2><p data-en="Every AI answer goes through data centers that use water and electricity. Much of what is published on the subject is in English.">Cada respuesta de una IA pasa por centros de datos que gastan agua y electricidad. Buena parte de lo que se publica sobre el tema está en inglés.</p><p class="tif" data-en="My TIF (Trabajo Integrador Final): the final project for my degree in Communication Sciences at the University of Buenos Aires.">Proyecto de mi TIF: Trabajo Integrador Final de la Licenciatura en Ciencias de la Comunicación, UBA.</p></div>
+<div><h2 data-en="Goal">Objetivo</h2><p data-en="To explain that cost in Spanish to people aged 16 to 30 who use AI every day.">Explicar ese costo en castellano a personas de 16 a 30 años que usan IA todos los días.</p></div>
+<div><h2 data-en="My role">Mi rol</h2><p data-en="Research, articles, branding, content plan and graphics for X. I directed the development of the site.">Investigación, artículos, identidad, plan de contenidos y placas para X. Dirigí el desarrollo del sitio.</p></div>
+<div><h2 data-en="Result">Resultado</h2><p data-en="A website, a game and an X account, all live. I handed in the TIF in December 2026.">Un sitio, un juego y una cuenta de X que están en línea. Entregué el TIF en diciembre de 2026.</p></div>
+</div>
+<div class="cifras"><div><b>12</b><span data-en="data journalism articles">artículos de periodismo de datos</span></div><div><b>54</b><span data-en="posts in the X calendar">piezas en el calendario de X</span></div><div><b>8</b><span data-en="content themes">líneas de contenido</span></div><div><b>7</b><span data-en="stops on the 3D tour">paradas en el recorrido 3D</span></div></div>
+<figure><img loading=lazy src="img/sdd-sala3d.webp" width="1280" height="822" alt="Recorrido en 3D por una sala de servidores" data-alt="3D tour of a server room"></figure>
+<div class="fila f2"><figure><img loading=lazy src="img/sdd-articulos.webp" width="1266" height="822" alt="Sección de artículos del sitio" data-alt="Articles section of the site"></figure><figure><img loading=lazy src="img/sdd-nota.webp" width="1266" height="822" alt="Artículo: El ciclo invisible del agua" data-alt="Article: The invisible water cycle"></figure></div>
+<div class="fila f2"><figure><img loading=lazy src="img/sdd-calculadora.webp" width="1266" height="822" alt="Calculadora de agua y cuestionario" data-alt="Water calculator and quiz"></figure><figure><img loading=lazy src="img/sdd-jugar.webp" width="1266" height="822" alt="Entrada al simulador SequIA desde el sitio" data-alt="Link to the SequIA game from the site"></figure></div>
+<div class="cels"><figure><img loading=lazy src="img/sdd-cel-inicio.webp" width="375" height="812" alt="Portada en el celular" data-alt="Home page on a phone"></figure><figure><img loading=lazy src="img/sdd-cel-articulos.webp" width="375" height="812" alt="Artículos en el celular" data-alt="Articles on a phone"></figure><figure><img loading=lazy src="img/sdd-cel-calculadora.webp" width="375" height="812" alt="Calculadora en el celular" data-alt="Calculator on a phone"></figure></div>
+<div class="t"><h2 data-en="Social media">La difusión</h2><div><p data-en="I chose X because threads let you show where a number comes from, and links work well next to text. The calendar runs from October 1 to the end of the year.">Elegí X porque el hilo permite mostrar de dónde sale un número y el enlace convive bien con el texto. El calendario va del 1 de octubre a fin de año.</p><p data-en="My favorite piece is &quot;Lunes de litros&quot; (Liter Mondays): every week, how much water AI used worldwide, turned into something you can picture, such as Olympic pools.">La pieza que más me gusta es &quot;Lunes de litros&quot;: cada semana, cuánta agua gastó la IA en el mundo, pasada a algo que se pueda imaginar, como piletas olímpicas.</p></div></div>
+<div class="fila f4"><figure><img loading=lazy src="img/sdd-vaso.webp" width="900" height="1125" alt="Posteo Mito o dato sobre el vaso de agua" data-alt="Myth or fact post about the glass of water"></figure><figure><img loading=lazy src="img/sdd-planta.webp" width="900" height="1125" alt="Posteo con la cifra 87%" data-alt="Post about the 87% figure"></figure><figure><img loading=lazy src="img/sdd-contador.webp" width="900" height="1125" alt="Posteo que explica el contador" data-alt="Post explaining the counter"></figure><figure><img loading=lazy src="img/sdd-patagonia.webp" width="900" height="1125" alt="Posteo sobre centros de datos en la Patagonia" data-alt="Post about data centers in Patagonia"></figure></div>
+</div></div>
+<a class="sigue" href="#sequia"><span class="in" style="display:block"><span data-en="Next project">Proyecto siguiente</span><b>SequIA</b></span></a>
+</article>
+
+<article class="caso" id="sequia" hidden>
+<header class="band top" style="background:#4fd6ff"><div class="in">
+<a class="btn volver" href="#proyectos" data-en="Back to projects">Volver a proyectos</a>
+<h1>SequIA</h1><p class="lead" data-en="A web simulation game where you run an AI data center. You have to balance the budget, the incoming queries and the use of water and energy until you reach one of six endings.">Un juego web de simulación en el que manejás un centro de datos de IA. Tenés que equilibrar el presupuesto, las consultas que llegan y el consumo de agua y energía hasta llegar a uno de seis finales.</p>
+<dl class="datos"><div><dt data-en="Year">Año</dt><dd>2026</dd></div><div><dt data-en="My work">Mi trabajo</dt><dd data-en="Concept, rules, writing and development direction">Concepto, reglas, textos y dirección del desarrollo</dd></div><div><dt data-en="Tools">Herramientas</dt><dd>Canva, GitHub, Vercel, Claude, Gemini</dd></div></dl><p class="acc"><a class="arr btn lleno" href="https://sequ-ia.com.ar" target="_blank" rel="noopener" data-en="Play at sequ-ia.com.ar">Jugar en sequ-ia.com.ar</a></p>
+</div></header>
+<div class="band"><div class="in cuerpo">
+<figure><img src="img/sequia-inicio.webp" width="1280" height="800" alt="Pantalla de inicio de SequIA con Gotia, la mascota" data-alt="SequIA home screen with Gotia, the mascot"></figure>
+<div class="cuatro">
+<div><h2 data-en="Context">Contexto</h2><p data-en="It is the second part of Sed de Datos. The name combines sequía, the Spanish word for drought, with IA, Spanish for AI.">Es la segunda pieza de Sed de Datos. El nombre junta sequía con IA.</p></div>
+<div><h2 data-en="Goal">Objetivo</h2><p data-en="To let players feel the dilemma: you choose where to build the data center, respond to heat waves and droughts, and each decision affects water, energy and budget.">Que el dilema se sienta al jugar: elegís dónde poner el centro de datos, respondés a olas de calor y sequías, y cada decisión mueve el agua, la energía y el presupuesto.</p></div>
+<div><h2 data-en="My role">Mi rol</h2><p data-en="I came up with the concept, the rules and the characters, wrote the text and directed the development.">Pensé el concepto, las reglas y los personajes, escribí los textos y dirigí el desarrollo.</p></div>
+<div><h2 data-en="Result">Resultado</h2><p data-en="It is live, and you can install it on a phone from the browser, with no app store.">Está en línea y se instala en el celular desde el navegador, sin pasar por una tienda.</p></div>
+</div>
+<div class="cifras"><div><b>3</b><span data-en="locations to choose from">zonas para elegir</span></div><div><b>3</b><span data-en="difficulty levels">dificultades</span></div><div><b>6</b><span data-en="possible endings">finales posibles</span></div><div><b>5</b><span data-en="scores at the end">puntajes al terminar</span></div></div>
+<h2 class="sub" data-en="A game in progress">Una partida</h2>
+<div class="fila f3 juego"><figure><img loading=lazy src="img/sequia-zonas.webp" width="760" height="900" alt="Elección de la zona para el centro de datos" data-alt="Choosing where to build the data center"></figure><figure><img loading=lazy src="img/sequia-resultado.webp" width="760" height="900" alt="Resultado del día 1" data-alt="Result of day 1"></figure><figure><img loading=lazy src="img/sequia-ola.webp" width="760" height="900" alt="Día 2 de la partida: ola de calor" data-alt="Day 2 of the game: heat wave"></figure><figure><img loading=lazy src="img/sequia-dia4.webp" width="760" height="900" alt="Día 4 de la partida: sube el agua acumulada" data-alt="Day 4 of the game: the water used goes up"></figure><figure><img loading=lazy src="img/sequia-final.webp" width="760" height="900" alt="Final de la partida: Equilibrio" data-alt="End of the game: Balance"></figure><figure><img loading=lazy src="img/sequia-laboratorio.webp" width="760" height="900" alt="Laboratorio de experimentos" data-alt="Experiment lab"></figure></div>
+<div class="fila f2"><figure><img loading=lazy src="img/sequia-portada.webp" width="900" height="473" alt="Imagen de SequIA para compartir en redes" data-alt="SequIA image for sharing on social media"></figure><figure><img loading=lazy src="img/sdd-portada.webp" width="900" height="473" alt="Imagen de Sed de Datos para compartir en redes" data-alt="Sed de Datos image for sharing on social media"></figure></div>
+</div></div>
+<a class="sigue" href="#comu-fest"><span class="in" style="display:block"><span data-en="Next project">Proyecto siguiente</span><b>Comu Fest</b></span></a>
+</article>
+
+<article class="caso" id="comu-fest" hidden>
+<header class="band top" style="background:#671e84;color:#fff"><div class="in">
+<a class="btn volver claro" href="#proyectos" data-en="Back to projects">Volver a proyectos</a>
+<h1>Comu Fest</h1><p class="lead" data-en="Print pieces for the 40th anniversary party of the Communication Sciences degree at the University of Buenos Aires, aimed at first-year students.">Las piezas impresas de la fiesta por los 40 años de Ciencias de la Comunicación de la UBA, pensadas para ingresantes.</p>
+<dl class="datos"><div><dt data-en="Year">Año</dt><dd>2025</dd></div><div><dt data-en="Tools">Herramientas</dt><dd>Canva, CapCut</dd></div></dl>
+</div></header>
+<div class="band"><div class="in cuerpo">
+<div class="fila f3"><figure><img src="img/comu-discurso.webp" width="607" height="859" alt="Afiche: Ingresante, pero con discurso" data-alt="Poster: first-year student, but with opinions"></figure><figure><img src="img/comu-panoptico.webp" width="607" height="859" alt="Afiche: Ingresé a Comu y ya siento el panóptico del parcial" data-alt="Poster: I can already feel the panopticon of the midterm"></figure><figure><img src="img/comu-venite.webp" width="607" height="859" alt="Afiche: Venite para la Comu Fest" data-alt="Poster: come to Comu Fest"></figure></div>
+<div class="cuatro">
+<div><h2 data-en="Context">Contexto</h2><p data-en="The degree was turning 40 and celebrated with a party on December 5, 2025, at Complejo C Art Media in Buenos Aires.">La carrera cumplía 40 años y lo festejaba con una fiesta el 5 de diciembre de 2025 en el Complejo C Art Media.</p><p class="tif" data-en="This was a group project: we planned the campaign and the branding as a team.">Fue un trabajo en grupo: pensamos la campaña y la identidad en equipo.</p></div>
+<div><h2 data-en="Goal">Objetivo</h2><p data-en="To invite first-year students with jokes they will get after two months of classes, such as &quot;I can already feel the panopticon of the midterm&quot;.">Invitar a quienes recién entran a la carrera con chistes que van a entender a los dos meses de cursada: &quot;Ingresante, pero con discurso&quot;, &quot;ya siento el panóptico del parcial&quot;.</p></div>
+<div><h2 data-en="My role">Mi rol</h2><p data-en="I designed the posters, postcards, flyers and leaflets. I also contributed to the branding.">Diseñé los afiches, las postales, los folletos y los trípticos. También aporté a la identidad de marca.</p></div>
+<div><h2 data-en="Result">Resultado</h2><p data-en="A set of print pieces that share colors, typography and altered portraits of the authors read in the degree.">Un juego de piezas impresas que comparten colores, tipografía y los retratos intervenidos de los autores que se leen en la carrera.</p></div>
+</div>
+<div class="t"><h2 data-en="The branding">La identidad</h2><div><p data-en="Purples and greens, overlapping circles and a worn typeface for headlines. The system included contrast tests to check which combinations are easy to read.">Violetas y verdes, círculos que se superponen y una tipografía gastada para los títulos. El sistema incluyó pruebas de contraste para saber qué combinaciones se leen bien.</p></div></div>
+<div class="muestras"><span style="background:#671E84;color:#fff">#671E84</span><span style="background:#570075;color:#fff">#570075</span><span style="background:#D5B8EB;color:#10182b">#D5B8EB</span><span style="background:#39C494;color:#10182b">#39C494</span><span style="background:#94C1A7;color:#10182b">#94C1A7</span><span style="background:#094734;color:#fff">#094734</span></div>
+<h2 class="sub" data-en="Leaflets">Trípticos</h2>
+<figure><img loading=lazy src="img/comu-triptico.webp" width="900" height="582" alt="Tríptico de la Comu Fest: bienvenida, DJs y entrada" data-alt="Comu Fest leaflet: welcome, DJs and tickets"></figure>
+<div class="fila f3"><figure><img loading=lazy src="img/comu-triptico-2.webp" width="706" height="686" alt="Tríptico: Señora de las 4 décadas" data-alt="Leaflet: Lady of the 4 decades"></figure><figure><img loading=lazy src="img/comu-triptico-3.webp" width="705" height="683" alt="Tríptico: La fiesta de los 40, pero sin drama" data-alt="Leaflet: a 40th birthday without the drama"></figure><figure><img loading=lazy src="img/comu-triptico-4.webp" width="705" height="683" alt="Tríptico: Comu Fest en el C" data-alt="Leaflet: Comu Fest at Complejo C"></figure></div>
+<h2 class="sub" data-en="Postcards and flyers">Postales y folletos</h2>
+<div class="fila f2"><figure><img loading=lazy src="img/comu-postal-1.webp" width="541" height="360" alt="Frente de postal con seis retratos intervenidos" data-alt="Front of a postcard: six altered portraits"></figure><figure><img loading=lazy src="img/comu-postal-2.webp" width="502" height="346" alt="Frente de postal con el 40 y gente bailando" data-alt="Front of a postcard: the number 40 and people dancing"></figure><figure><img loading=lazy src="img/comu-postal-3.webp" width="593" height="407" alt="Frente de postal: Comunidad" data-alt="Front of a postcard: Community"></figure><figure><img loading=lazy src="img/comu-postal-dorso.webp" width="506" height="360" alt="Dorso de postal: Comunicar, conectar, celebrar" data-alt="Back of the postcard: communicate, connect, celebrate"></figure></div>
+<div class="fila f2 angosta"><figure><img loading=lazy src="img/comu-invitacion.webp" width="635" height="900" alt="Folleto con invitación de cumpleaños" data-alt="Flyer with a birthday invitation"></figure><figure><img loading=lazy src="img/comu-volante.webp" width="605" height="859" alt="Folleto: Comu Fest, cumple 40" data-alt="Flyer: Comu Fest turns 40"></figure></div>
+<div class="t"><h2 data-en="Group work">El trabajo en grupo</h2><div><p data-en="The group campaign also had a roll-up banner, a kit for first-year students, stamps and masks with the same portraits.">La campaña del grupo sumó un autoportante, un kit para ingresantes, estampillas y caretas con los mismos retratos.</p></div></div>
+<div class="fila f2"><figure><img loading=lazy src="img/comu-autoportante.webp" width="725" height="775" alt="Autoportante: Es hoy. Todo lo demás es bibliografía" data-alt="Roll-up banner: It is today. Everything else is reading material"></figure><figure><img loading=lazy src="img/comu-estampillas.webp" width="725" height="775" alt="Estampillas de los autores" data-alt="Stamps of the authors"></figure></div>
+<div class="fila f2 angosta"><figure><img loading=lazy src="img/comu-kit.webp" width="408" height="592" alt="Comu Kit Ingresante" data-alt="Comu Kit for first-year students"></figure><figure><img loading=lazy src="img/comu-caretas.webp" width="714" height="1024" alt="Caretas con los retratos intervenidos" data-alt="Masks with the altered portraits"></figure></div>
+</div></div>
+<a class="sigue" href="#hecho-en-buenos-aires"><span class="in" style="display:block"><span data-en="Next project">Proyecto siguiente</span><b>Hecho en Buenos Aires</b></span></a>
+</article>
+
+<article class="caso" id="hecho-en-buenos-aires" hidden>
+<header class="band top" style="background:#b32222;color:#fff"><div class="in">
+<a class="btn volver claro" href="#proyectos" data-en="Back to projects">Volver a proyectos</a>
+<h1>Hecho en Buenos Aires</h1><p class="lead" data-en="Social media for a social enterprise that publishes a street paper sold by people experiencing homelessness.">Redes sociales para una empresa social que edita una revista y la venden personas en situación de calle.</p>
+<dl class="datos"><div><dt data-en="Dates">Período</dt><dd data-en="July 2025 to January 2026">Julio de 2025 a enero de 2026</dd></div><div><dt data-en="My work">Mi trabajo</dt><dd data-en="Post design, copy and editorial calendar">Diseño de los posteos, copies y calendario editorial</dd></div><div><dt data-en="Tools">Herramientas</dt><dd>Canva, Excel, Meta Business Suite</dd></div></dl>
+</div></header>
+<div class="band"><div class="in cuerpo">
+<div class="cel"><figure><img src="img/hba-celular.webp" width="400" height="790" alt="Maqueta del perfil de Instagram con los posteos" data-alt="Mockup of the Instagram profile with the posts"></figure><div class="fila f2"><figure><img src="img/hba-suscripcion.webp" width="738" height="921" alt="Posteo: Sumate al movimiento HBA" data-alt="Post: Join the HBA movement"></figure><figure><img src="img/hba-arte.webp" width="738" height="921" alt="Posteo: El arte unifica y sana" data-alt="Post: Art unites and heals"></figure></div>
+</div>
+<div class="cuatro">
+<div><h2 data-en="Context">Contexto</h2><p data-en="Hecho en Buenos Aires is a cooperative with 25 years of history. It runs the magazine, an art workshop and support services for its vendors.">Hecho en Buenos Aires es una cooperativa con 25 años de historia. Tiene la revista, un taller de arte y acompañamiento para quienes la venden.</p></div>
+<div><h2 data-en="Goal">Objetivo</h2><p data-en="To show the work of the organization, bring people to the magazine and gain subscribers.">Mostrar el trabajo de la organización, acercar gente a la revista y sumar suscripciones.</p></div>
+<div><h2 data-en="My role">Mi rol</h2><p data-en="I designed the posts, wrote the copy and ran the calendar. For each post I defined the audience, the goal, the format and the materials.">Diseñé los posteos, escribí los copies y llevé el calendario. Cada publicación tenía definido a quién le hablaba, qué buscaba, el formato y los materiales.</p></div>
+<div><h2 data-en="Result">Resultado</h2><p data-en="I made 15 posts a month, and all of them went out on the planned date.">Fueron 15 publicaciones por mes y todas salieron en la fecha prevista.</p></div>
+</div>
+<div class="t"><h2 data-en="The visuals">La gráfica</h2><div><p data-en="Many of the backgrounds come from drawings and artworks made in the Arte HBA workshop. The colors (red, purple, blue, green and orange) repeat across the feed.">Muchos fondos salen de dibujos y obras del taller Arte HBA. Los colores (rojo, violeta, azul, verde y naranja) se repiten en todo el feed.</p></div></div>
+<div class="fila f3"><figure><img loading=lazy src="img/hba-artehba.webp" width="738" height="921" alt="Portada de carrusel: Arte Hecho en Buenos Aires" data-alt="Carousel cover: Arte Hecho en Buenos Aires"></figure><figure><img loading=lazy src="img/hba-invitacion.webp" width="738" height="921" alt="Posteo que invita a ver obras del taller" data-alt="Post inviting people to see art from the workshop"></figure><figure><img loading=lazy src="img/hba-vendedor.webp" width="738" height="921" alt="Posteo: Encontrá a tu vendedor más cercano" data-alt="Post: Find your nearest vendor"></figure></div>
+</div></div>
+<a class="sigue" href="#sed-de-datos"><span class="in" style="display:block"><span data-en="Next project">Proyecto siguiente</span><b>Sed de Datos</b></span></a>
+</article>
+
+<style>
+.tjs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.tj{display:flex;flex-direction:column;min-height:236px;padding:24px;border:2px solid var(--tinta);border-radius:var(--r);text-decoration:none;background:#fff;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.tj:hover{transform:translateY(-6px);box-shadow:0 22px 40px #10182b33}
+.tj.osc{background:var(--tinta);color:#fff}.tj.roja{background:var(--rojo);border-color:var(--rojo);color:#fff}.tj.vacia{background:transparent}
+.tj .in-l{font-size:40px;font-weight:800;line-height:34px;letter-spacing:-.05em}
+.tj>svg,.tj .in-l{transition:transform .5s var(--ease);transform-origin:left}.tj:hover>svg,.tj:hover .in-l{transform:scale(1.14)}
+.hilo{position:relative;height:2px;background:currentColor;margin:auto 4px 20px;width:calc(55% - 8px);transition:width .7s var(--ease)}
+.tj:hover .hilo{width:calc(100% - 8px)}
+.hilo::before,.hilo::after{content:'';position:absolute;top:-4px;width:10px;height:10px;border-radius:50%;background:currentColor}
+.hilo::before{left:-4px}.hilo::after{right:-4px}
+.tj b{display:block;font-size:24px;line-height:1.15;letter-spacing:-.015em}.tj small{font-size:16px}
+.datosc{display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px;margin-top:clamp(28px,3.5vw,44px)}
+.mail{font-size:clamp(20px,3vw,38px);font-weight:800;letter-spacing:-.025em;overflow-wrap:anywhere;text-decoration-thickness:2px;text-underline-offset:5px}
+.lugar{display:flex;align-items:center;gap:8px;font-weight:600;margin-left:auto}
+@media(max-width:1000px){.tjs{grid-template-columns:repeat(2,minmax(0,1fr))}.tj{min-height:200px}.lugar{margin-left:0;flex-basis:100%}}
+@media(max-width:560px){.tjs{gap:10px}.tj{min-height:172px;padding:16px;border-radius:18px}.tj b{font-size:20px}.tj small{font-size:14px;letter-spacing:-.01em}}
+footer{background:var(--tinta);color:#fff;padding:26px max(5vw,20px)}
+footer .in{display:flex;flex-wrap:wrap;gap:10px 28px}footer .q{margin-right:auto}
+.cont{padding-bottom:max(84px,8vw)}
+@media(max-width:480px){footer .q{flex-basis:100%}}
+</style>
+<section class="band sol cont" id="contacto" style="border-top:2px solid"><div class="in">
+<div class="cab"><h2><span class="num">06</span><span data-en="Contact">Contacto</span></h2><p class="bajada" data-en="I am looking for a job in marketing, content or communication. If you have a position or a project, write to me.">Estoy buscando trabajo en marketing, contenido o comunicación. Si tenés un puesto o un proyecto, escribime.</p></div>
+<div class="tjs">
+<a class="tj osc" href="mailto:cai.gianni.agustin@gmail.com" ><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.500 7.500l8.500 6 8.500-6"/></svg><span class="hilo" aria-hidden="true"></span><span><b data-en="Email">Mail</b><small data-en="Write to me">Escribime</small></span></a>
+<a class="tj roja" href="https://wa.me/5491138600225" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.4A8.5 8.5 0 1 1 8 19.3z"/><path d="M9 8.5c0 3.5 3 6.5 6.500 6.500l1-1.800-2.200-1.100-1 .9a5 5 0 0 1-2.300-2.300l.9-1L10.800 7.500z"/></svg><span class="hilo" aria-hidden="true"></span><span><b>WhatsApp</b><small>+54 9 11 3860-0225</small></span></a>
+<a class="tj " href="https://www.linkedin.com/in/agustin-lionel-gianni/" target="_blank" rel="noopener"><span class="in-l" aria-hidden="true">in</span><span class="hilo" aria-hidden="true"></span><span><b>LinkedIn</b><small data-en="See my profile">Ver mi perfil</small></span></a>
+<a class="tj vacia cv" href="CV-Agustin-Gianni.pdf" download><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9.500 13h5M9.500 17h5"/></svg><span class="hilo" aria-hidden="true"></span><span><b>CV</b><small data-en="Download PDF">Descargar PDF</small></span></a>
+</div>
+<div class="datosc"><a class="mail" id="mail" href="mailto:cai.gianni.agustin@gmail.com">cai.gianni.agustin@gmail.com</a><button class="btn" id="copiar" data-en="Copy">Copiar</button><p class="lugar"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M12 21s7-6.200 7-11.500a7 7 0 0 0-14 0C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg>Avellaneda, Buenos Aires</p></div>
+</div></section>
+<footer><div class="in"><span class="q">Agustín Gianni, 2026</span><a href="https://www.linkedin.com/in/agustin-lionel-gianni/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:cai.gianni.agustin@gmail.com" data-en="Get in touch">Escribime</a></div></footer>
+<button id="sube" aria-label="Volver arriba / Back to top"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6 6 6"/></svg></button>
+
+<script>
+{
+const $=i=>document.getElementById(i),todos=(q,f)=>document.querySelectorAll(q).forEach(f);
+let en=false;const quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;const tx=(a,b)=>en?b:a;
+/* Galería. Para sumar una pieza: copiá la imagen a img/ y agregá una línea con nombre, ancho, alto y descripción en los dos idiomas */
+const tiras={
+sdd:{t:['Sed de Datos','Sed de Datos'],b:['Placas para X','Graphics for X'],p:[
+['sdd-electricidad',900,1125,'La IA y la electricidad del mundo','AI and the world’s electricity'],
+['sdd-escala',900,1125,'La trampa de la escala','The scale trap'],
+['sdd-renovables',900,1125,'Mito o dato: energía eólica y solar','Myth or fact: wind and solar power'],
+['sdd-sankey',900,1125,'El agua de entrenar GPT-3','The water used to train GPT-3'],
+['sdd-estres',900,1125,'Centros de datos en zonas de estrés hídrico','Data centers in water-stressed areas'],
+['sdd-directa',900,1125,'Agua directa e indirecta','Direct and indirect water'],
+['sdd-2030',900,1125,'Proyección para 2030','Projection for 2030'],
+['sdd-asimetria',900,1125,'Norte y Sur Global','Global North and South'],
+['sdd-promo',900,1125,'Promoción de SequIA','SequIA promotion']]},
+hba:{t:['Hecho en Buenos Aires','Hecho en Buenos Aires'],b:['Posteos de Instagram','Instagram posts'],p:[
+['hba-tapas',738,918,'Portada de carrusel con tapas históricas','Carousel cover with past issues'],
+['hba-comunidad',738,921,'Invitación a conocer la sede','Invitation to visit the headquarters'],
+['hba-edicion',738,921,'Nueva edición, septiembre de 2025','New issue, September 2025'],
+['hba-espejo',738,921,'El espejo de la cultura porteña','A mirror of Buenos Aires culture'],
+['hba-apoya',738,918,'Apoyá este proyecto','Support this project']]},
+comu:{t:['Comu Fest','Comu Fest'],b:['Folletos, postal y tríptico','Flyers, postcard and leaflet'],p:[
+['comu-invitacion',635,900,'Folleto con invitación de cumpleaños','Flyer with a birthday invitation'],
+['comu-postal-2',502,346,'Postal','Postcard'],
+['comu-triptico-2',706,686,'Tríptico, dos cuerpos','Leaflet, two panels'],
+['comu-volante',605,859,'Folleto','Flyer'],
+['comu-postal-3',593,407,'Postal Comunidad','Comunidad postcard'],
+['comu-triptico-3',705,683,'Tríptico, interior','Leaflet, inside']]}};
+const fle=d=>`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="${d}"/></svg>`;
+const pintar=()=>{for(const k in tiras){const g=tiras[k],i=+en,x=$('g-'+k).querySelector('.riel')?.scrollLeft||0;
+  $('g-'+k).innerHTML=`<div class="t1"><div><h3>${g.t[i]}</h3><p>${g.b[i]}</p></div><div class="fl"><button data-d="-1" aria-label="${tx('Anteriores','Previous')}">${fle('M15 5l-7 7 7 7')}</button><button data-d="1" aria-label="${tx('Siguientes','Next')}">${fle('M9 5l7 7-7 7')}</button></div></div><div class="riel">${g.p.map((p,j)=>`<button data-j="${j}" aria-label="${tx('Ampliar','Enlarge')}: ${p[3+i]}"><img loading="lazy" src="img/${p[0]}.webp" width="${p[1]}" height="${p[2]}" alt="${p[3+i]}"></button>`).join('')}</div>`;
+  $('g-'+k).querySelector('.riel').scrollLeft=x}};
+let vis=[],act=0;
+const ver=i=>{act=(i+vis.length)%vis.length;const p=vis[act];$('vimg').src=`img/${p[0]}.webp`;$('vimg').alt=$('vtxt').textContent=p[3+en]};
+for(const k in tiras)$('g-'+k).onclick=e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.d){const r=$('g-'+k).querySelector('.riel');r.scrollBy({left:b.dataset.d*r.clientWidth*.8,behavior:'smooth'})}
+  else{vis=tiras[k].p;ver(+b.dataset.j);$('visor').showModal()}};
+todos('.caso',c=>c.addEventListener('click',e=>{const f=e.target.closest('figure');if(!f)return;
+  const l=[...c.querySelectorAll('figure img')];vis=l.map(m=>[m.getAttribute('src').slice(4,-5),0,0,m.alt,m.alt]);ver(l.indexOf(f.querySelector('img')));$('visor').showModal()}));
+/* Los carruseles también se arrastran con el mouse */
+for(const k in tiras){const g=$('g-'+k);let r=null,x0=0,s0=0,mov=false;
+  g.addEventListener('pointerdown',e=>{if(e.pointerType==='mouse'&&e.button===0&&(r=e.target.closest('.riel'))){x0=e.clientX;s0=r.scrollLeft;mov=false}});
+  addEventListener('pointermove',e=>{if(!r)return;const d=e.clientX-x0;if(Math.abs(d)>6){mov=true;r.classList.add('arr-a')}if(mov)r.scrollLeft=s0-d});
+  addEventListener('pointerup',()=>{if(r){const q=r;r=null;setTimeout(()=>{mov=false;q.classList.remove('arr-a')},0)}});
+  g.addEventListener('click',e=>{if(mov){e.stopPropagation();e.preventDefault()}},true)}
+$('vant').onclick=()=>ver(act-1);$('vsig').onclick=()=>ver(act+1);$('vcer').onclick=()=>$('visor').close();
+$('visor').onclick=e=>{if(e.target===$('visor'))$('visor').close()};
+$('visor').onkeydown=e=>{if(e.key==='ArrowLeft')ver(act-1);if(e.key==='ArrowRight')ver(act+1)};
+
+/* Idioma: el español está en la página y el inglés en cada data-en */
+const idioma=l=>{en=l==='en';document.documentElement.lang=en?'en':'es-AR';
+  todos('[data-en]',e=>{e.dataset.es??=e.innerHTML;e.innerHTML=en?e.dataset.en:e.dataset.es});
+  todos('[data-alt]',m=>{m.dataset.alte??=m.alt;m.alt=en?m.dataset.alt:m.dataset.alte});
+  todos('.cv',a=>a.setAttribute('href',en?'CV-Agustin-Gianni-EN.pdf':'CV-Agustin-Gianni.pdf'));
+  todos('[data-l]',b=>b.setAttribute('aria-pressed',b.dataset.l===l));pintar();
+  try{localStorage.setItem('idioma',l)}catch{}};
+todos('[data-l]',b=>b.onclick=()=>idioma(b.dataset.l));
+let guardado;try{guardado=localStorage.getItem('idioma')}catch{}
+idioma(guardado==='en'?'en':'es');
+
+/* Menú del celular */
+const menu=v=>{$('menu').classList.toggle('ver',v);$('abrir').setAttribute('aria-expanded',v)};
+$('abrir').onclick=()=>menu(!$('menu').classList.contains('ver'));
+$('menu').onclick=e=>{if(e.target.closest('a'))menu(false)};
+
+/* Cada caso se abre con su propio enlace, por ejemplo #comu-fest */
+let origen=null;
+todos('.proy a,.sigue',a=>a.addEventListener('click',()=>origen=a.querySelector('.tapa')||a));
+const ruta=primera=>{
+  const id=location.hash.slice(1),el=id&&$(id),caso=el&&el.classList.contains('caso'),abierto=document.querySelector('.caso:not([hidden])');
+  if(id==='contacto')return el.scrollIntoView();
+  const cambia=caso?abierto!==el:!!abierto;
+  const poner=()=>{
+    todos('.caso',c=>c.hidden=c!==el);$('portada').hidden=!!caso;
+    document.documentElement.style.scrollBehavior='auto';if(caso){scrollTo(0,0);requestAnimationFrame(()=>requestAnimationFrame(()=>{scrollTo(0,0);document.documentElement.style.scrollBehavior=''}))}else document.documentElement.style.scrollBehavior='';
+    if(!caso&&el)el.scrollIntoView({behavior:cambia?'instant':'auto'});
+    alBajar()};
+  /* La tapa de la tarjeta crece hasta ser el encabezado del caso */
+  if(primera===true||!cambia||!document.startViewTransition||quieto)return poner();
+  const o=origen;origen=null;if(o)o.style.viewTransitionName='panel';
+  const top=caso&&o&&el.querySelector('.top');
+  const v=document.startViewTransition(()=>{if(o)o.style.viewTransitionName='';poner();if(top)top.style.viewTransitionName='panel'});
+  v.finished.finally(()=>{if(top)top.style.viewTransitionName=''});
+};
+/* Progreso de lectura, sección activa y botón para subir */
+const alBajar=()=>{
+  const m=document.documentElement.scrollHeight-innerHeight;
+  $('avance').style.transform=`scaleX(${m>0?Math.min(1,scrollY/m):0})`;
+  $('sube').classList.toggle('si',scrollY>700);
+  /* La flecha se corre para no tapar el pie */
+  $('sube').style.marginBottom=Math.max(0,innerHeight-document.querySelector('footer').getBoundingClientRect().top)+'px';
+  let a='';if(!$('portada').hidden)todos('#portada section[id]',x=>{if(x.getBoundingClientRect().top<innerHeight*.4)a=x.id});
+  todos('.menu a:not(.btn)',l=>l.classList.toggle('act',l.hash==='#'+a))};
+addEventListener('scroll',alBajar,{passive:true});addEventListener('resize',alBajar);
+$('sube').onclick=()=>scrollTo({top:0,behavior:quieto?'instant':'smooth'});
+/* Cada bloque aparece cuando entra en pantalla */
+if(!quieto&&'IntersectionObserver'in window){
+  const contar=b=>{const f=+b.textContent,t0=performance.now(),paso=t=>{const k=Math.min(1,(t-t0)/1100);b.textContent=Math.round(f*(1-(1-k)**3));if(k<1)requestAnimationFrame(paso)};requestAnimationFrame(paso)};
+  const mira=new IntersectionObserver(l=>l.forEach(e=>{if(!e.isIntersecting)return;mira.unobserve(e.target);e.target.classList.replace('rv','ve');
+    if(e.target.matches('.cifras'))e.target.querySelectorAll('b').forEach(contar)}),{rootMargin:'0px 0px -8% 0px',threshold:.02});
+  todos('.cab,.proy a,.yo>*,.etq>div,.exp article,.estudios>div,.tira,.tj,.sv,.datosc,.cuerpo>*',x=>{
+    const n=[...x.parentNode.children].indexOf(x);if(x.matches('.proy a,.estudios>div,.yo>*,.tj,.sv'))x.style.setProperty('--d',n%4*.09+'s');
+    x.classList.add('rv');mira.observe(x)});
+}
+addEventListener('hashchange',ruta);ruta(true);alBajar();
+
+/* CV: en un hosting común es un enlace de descarga normal. Esto solo hace falta para verlo dentro de Claude */
+if(window.claude?.use)todos('.cv',a=>a.onclick=async e=>{e.preventDefault();const q=a.querySelector('small')||a,o=q.innerHTML;
+  try{const d=await claude.use('downloads');await d.save({filename:a.getAttribute('href'),data:await(await fetch(a.getAttribute('href'))).blob()})}
+  catch{q.textContent=tx('No se pudo descargar','Download failed');setTimeout(()=>q.innerHTML=o,2500)}});
+
+const cop=$('copiar');
+cop.onclick=async()=>{const o=cop.innerHTML;if(cop.dataset.ya)return;cop.dataset.ya=1;
+  try{await navigator.clipboard.writeText('cai.gianni.agustin@gmail.com');cop.textContent=tx('Copiado','Copied')}
+  catch{getSelection().selectAllChildren($('mail'));cop.textContent=tx('Seleccionado, copialo','Selected, now copy it')}
+  setTimeout(()=>{cop.innerHTML=o;delete cop.dataset.ya},2000)};
+}
+</script>
+</body>
+</html>
