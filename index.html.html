@@ -189,7 +189,7 @@ html{overflow-anchor:none}
 </div>
 <div class="etq">
 <div><h3 data-en="Tools">Herramientas</h3><ul class="tags"><li>#Excel</li><li>#Google_Analytics</li><li>#Canva</li><li>#CapCut</li><li>#Meta_Business_Suite</li><li>#Google_Ads</li><li>#Salesforce</li><li>#HubSpot</li></ul></div>
-<div><h3 data-en="Skills">Habilidades</h3><ul class="tags"><li>#Data_Analysis</li><li data-en="#Digital_Strategy">#Estrategia_Digital</li><li>#Social_Listening</li><li data-en="#Client_Management">#Gestión_de_Clientes</li><li>#Storytelling</li><li data-en="#Content_Calendars">#Calendarios_de_Contenido</li></ul></div>
+<div><h3 data-en="Skills">Habilidades</h3><ul class="tags"><li data-en="#Data_Analysis">#Análisis_de_Datos</li><li data-en="#Digital_Strategy">#Estrategia_Digital</li><li>#Social_Listening</li><li data-en="#Client_Management">#Gestión_de_Clientes</li><li>#Storytelling</li><li data-en="#Content_Calendars">#Calendarios_de_Contenido</li></ul></div>
 </div></div></section>
 
 <style>
@@ -219,7 +219,7 @@ html{overflow-anchor:none}
 <div class="estudios">
 <div><h3 data-en="Education">Formación</h3><p data-en="Degree in Communication Sciences, University of Buenos Aires. 2020 to 2026, diploma in process.">Licenciatura en Ciencias de la Comunicación, UBA. 2020 a 2026, título en trámite.</p></div>
 <div><h3 data-en="Courses">Cursos</h3><p data-en="Community management and digital marketing">Community management y marketing digital</p><p>Google Analytics</p><p data-en="Intermediate Excel">Excel intermedio</p></div>
-<div><h3 data-en="Languages">Idiomas</h3><p data-en="Spanish (native)">Español nativo</p><p data-en="English, upper intermediate (B2)">Inglés intermedio-avanzado (B2)</p></div>
+<div><h3 data-en="Languages">Idiomas</h3><p data-en="Spanish (native)">Español nativo</p><p data-en="English (intermediate)">Inglés intermedio</p></div>
 </div></div></section>
 
 <style>
@@ -234,10 +234,12 @@ html{overflow-anchor:none}
 .riel{cursor:grab}.riel.arr-a{cursor:grabbing;scroll-snap-type:none;user-select:none}.riel button{transition:transform .5s var(--ease)}.riel button:hover{transform:translateY(-4px)}
 .riel img{-webkit-user-drag:none;height:100%;width:auto;max-width:none}
 @media(max-width:560px){.riel button{height:auto;width:74%}.riel img{width:100%;height:auto}.riel{align-items:center}}
-dialog{border:0;padding:0;background:transparent;max-width:min(94vw,1200px);color:#fff}
+dialog{border:0;padding:0;background:transparent;width:min(94vw,1200px);max-width:none;color:#fff}
+dialog .btn,dialog .btn:hover{transform:none}
 dialog::backdrop{background:#10182bec}
-dialog img{max-height:78vh;width:auto;margin:auto;border-radius:10px}
+dialog img{height:78vh;width:100%;object-fit:contain;pointer-events:none}
 .pieb{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;padding-top:14px}
+#vtxt{flex:1 1 220px}
 </style>
 <section class="band gal" id="galeria"><div class="in" style="width:100%">
 <div class="cab"><h2><span class="num">04</span><span data-en="Gallery">Galería</span></h2><p class="bajada" data-en="More pieces from each project. Click one to enlarge it. The originals are in Spanish.">Más piezas de cada proyecto. Tocá una para verla grande.</p></div>
@@ -246,7 +248,7 @@ dialog img{max-height:78vh;width:auto;margin:auto;border-radius:10px}
 <div class="in tira" id="g-comu" style="width:100%"></div>
 <div class="in tira" id="g-hba" style="width:100%"></div>
 </section>
-<dialog id="visor" aria-label="Pieza ampliada"><img id="vimg" alt=""><div class="pieb"><span id="vtxt"></span><span><button class="btn claro" id="vant" data-en="Previous">Anterior</button> <button class="btn claro" id="vsig" data-en="Next">Siguiente</button> <button class="btn claro" id="vcer" data-en="Close">Cerrar</button></span></div></dialog>
+
 <style>
 .svs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .sv{display:flex;flex-direction:column;align-items:flex-start;min-height:280px;padding:clamp(20px,2.4vw,32px);border:2px solid var(--tinta);border-radius:var(--r);background:var(--sol);transition:transform .6s var(--ease),box-shadow .6s var(--ease)}
@@ -266,6 +268,7 @@ dialog img{max-height:78vh;width:auto;margin:auto;border-radius:10px}
 <div class="sv "><span class="num">04</span><h3 data-en="Web design, UI/UX">Diseño web, UI/UX</h3><p data-en="Structure, screens and copy for sites that are quick to understand and easy to use on a phone.">Estructura, pantallas y textos de sitios que se entienden rápido y se usan bien desde el celular.</p><span class="hilo" aria-hidden="true"></span></div>
 </div></div></section>
 </main>
+<dialog id="visor" aria-label="Pieza ampliada"><img id="vimg" alt=""><div class="pieb"><span id="vtxt"></span><span><button class="btn claro" id="vant" data-en="Previous">Anterior</button> <button class="btn claro" id="vsig" data-en="Next">Siguiente</button> <button class="btn claro" id="vcer" data-en="Close">Cerrar</button></span></div></dialog>
 
 <style>
 .caso .volver{margin-bottom:32px}
@@ -379,7 +382,7 @@ dialog img{max-height:78vh;width:auto;margin:auto;border-radius:10px}
 <article class="caso" id="hecho-en-buenos-aires" hidden>
 <header class="band top" style="background:#b32222;color:#fff"><div class="in">
 <a class="btn volver claro" href="#proyectos" data-en="Back to projects">Volver a proyectos</a>
-<h1>Hecho en Buenos Aires</h1><p class="lead" data-en="Social media for a social enterprise that publishes a street paper sold by people experiencing homelessness.">Redes sociales para una empresa social que edita una revista y la venden personas en situación de calle.</p>
+<h1>Hecho en Buenos Aires</h1><p class="lead" data-en="Social media for a social enterprise that publishes a street paper sold by people experiencing homelessness.">Redes sociales para una empresa social que edita una revista que venden personas en situación de calle.</p>
 <dl class="datos"><div><dt data-en="Dates">Período</dt><dd data-en="July 2025 to January 2026">Julio de 2025 a enero de 2026</dd></div><div><dt data-en="My work">Mi trabajo</dt><dd data-en="Post design, copy and editorial calendar">Diseño de los posteos, copies y calendario editorial</dd></div><div><dt data-en="Tools">Herramientas</dt><dd>Canva, Excel, Meta Business Suite</dd></div></dl>
 </div></header>
 <div class="band"><div class="in cuerpo">
